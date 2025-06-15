@@ -1,1 +1,3 @@
 On the first day of our project, we created a schedule based on the hours allocated for team work. We then outlined the steps we would follow to build the heart rate monitor. Since only a few of the components had arrived, we examined each one and discussed how they would be connected within the circuit. Finally, we had a discussion on the possible design of the wearable, focusing on ease of use and comfort.
+
+In our Skill building session, we worked on our soldering technique and got an hands on experience on the hand tools like the handsaw, the pliers, chisels and files. In the soldering activity, we created a blinky badge and we made a stamp using the hand tools. 
