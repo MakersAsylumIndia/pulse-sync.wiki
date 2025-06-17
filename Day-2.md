@@ -9,3 +9,12 @@ After the tool training, we focused on our heart rate monitor project. We began 
 To test our setup, we searched for relevant codes to check the functioning of each component— the heart rate sensor, ring LED, display, and vibrating motor. Initially, we tested the setup using a basic two-legged LED. All circuits were connected properly, and the microcontroller remained cool throughout the process.
 
 In the end, we successfully ran all the sensors together without any issues, confirming that everything was functioning as intended.
+
+![LED soldering](https://github.com/user-attachments/assets/2eecf93d-1d85-4276-858e-7e694ec5a9d5)
+![BPM Checking](https://github.com/user-attachments/assets/4fc42780-a05f-46fa-8b76-ddd8d8dc684a)
+![Display soldering](https://github.com/user-attachments/assets/4d857726-3cec-47d3-8906-5d32c3638550)
+![Display working](https://github.com/user-attachments/assets/4fe42c53-1b60-42ea-b3aa-14f50e767bbc)
+![LED soldering](https://github.com/user-attachments/assets/4a44f6c6-564c-4859-9b05-fdac1a59569e)
+![BPM Checking](https://github.com/user-attachments/assets/f6b77f7f-0481-47b3-8ffa-d13c4d30b1c2)
+
+
